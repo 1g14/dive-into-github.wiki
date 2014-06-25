@@ -20,4 +20,4 @@ https://github.com/ にアクセスし、 **Sign up for GitHub** をクリック
 - Free $0/month
 - "Help me set up an organization next" のチェックはしない
 
-![sign-up-3](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-3.png)
+![sign-up-4](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-4.png)
