@@ -26,5 +26,6 @@ https://github.com/ にアクセスし、 **Sign up for GitHub** をクリック
 
 登録が完了すると、https://github.com/ユーザー名 で自分のGitHubページにアクセスすることができる
 
+![sign-up-5](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-5.png)
 ![sign-up-4](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-4.png)
 
