@@ -19,7 +19,7 @@ GitHubに公開鍵の登録などを行ったり、クライアントソフト�
 
 ## GitHub for Windows
 
-### 参考手順サイト
+### 参考手順ページ
 
 ここのページの手順を参考にWindowsにGitHub公式クライアントをインストールして、
 最初のリポジトリを作成するところまでやってみてください。
@@ -32,4 +32,4 @@ http://chocolatina.github.io/github-for-windows-tutorial/
 
 ## GitHub for Mac
 
-ほとんど手順はGitHub for Windowsと同じなので、GitHub for Windowsの参考手順サイトにしたがってください。
+ほとんど手順はGitHub for Windowsと同じなので、GitHub for Windowsの参考手順ページにしたがってください。
