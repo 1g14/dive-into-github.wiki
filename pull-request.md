@@ -59,13 +59,22 @@ Githubクライアントでは、ローカルの変更をコミットした後�
 Githubクライアントでは、**Sync** ボタンを押すと自動的にpullが実行され、リモートリポジトリの状態がローカルに同期される。
 
 _厳密に言うと、リモートのリポジトリの状態を取得するのは `git fetch` という別のコマンドの役目で、_
-_`git pull` は `git fetch` と `git merge` という2つのコマンドをまとめて実行するのに等しいのだが、_
+_`git pull` は `git fetch` と `git merge` という2つのコマンドを実行するのに等しいのだが、_
 _現時点ではそれを知っておく必要はないので割愛する。_
+
+### fork
+
+フォーク。Githubで他の人のリポジトリを自分のリポジトリとして複製すること。
+fork元がどこであるかの情報は持っているが、リポジトリとしては別物となるので、
+そこに対して行った編集やコミットなどの操作がfork元に影響を与えることはない。
 
 ## Pull Requestとは？
 
 略して **PR** というので、これからはそう表記する。
 あるリポジトリに対して自分の行った変更を、そのリポジトリの所有者に取り込んでもらうようにお願いすること。
+
+例えば、あるリポジトリのプログラムのバグを発見したのでそれを修正し、
+Pull Requestを出して取り込んでもらう、といった利用がされる。
 
 - 変更を取り込む -> Pull
 - お願いする -> Request
@@ -82,29 +91,24 @@ _現時点ではそれを知っておく必要はないので割愛する。_
 
 となることを理解しておく必要がある。
 
-### GitHubのサイトにアクセス
+## Pull Requestのステップ
 
-https://github.com/ にアクセスし、 **Sign up for GitHub** をクリックする
+1. PRを出したいリポジトリをフォーク
+2. 何か編集などを行う
+3. 編集した内容をコミットする
+4. fork元に対してPRを出す
+5. 取り込みOKであれば取り込んでもらえる
 
-![sign-up-1](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-1.png)
+## 実際にやってみる
 
-### アカウント情報の入力
+### PRを出したいリポジトリをフォーク
 
-必要な情報を入力し、 **Create an account** をクリックする
+テスト用のリポジトリ
+https://github.com/1g14/dive-into-github
 
-![sign-up-2](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-2.png)
+このリポジトリをフォークしてみましょう。
 
-### プランの選択
+![pr-1](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-1.png)
 
-以下を選択し、 **Finish sign up** をクリックする
 
-- Free $0/month
-- "Help me set up an organization next" のチェックはしない
-
-![sign-up-3](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-3.png)
-
-### 登録完了！
-
-登録が完了すると、https://github.com/ユーザー名 で自分のGitHubページにアクセスすることができる
-
-![sign-up-4](https://raw.github.com/wiki/1g14/dive-into-github/images/sign-up-4.png)
+### リポジトリをクローン(複製)
