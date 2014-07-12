@@ -103,12 +103,26 @@ Pull Requestを出して取り込んでもらう、といった利用がされ�
 
 ### PRを出したいリポジトリをフォーク
 
-テスト用のリポジトリ
+テスト用のリポジトリ  
 https://github.com/1g14/dive-into-github
 
 このリポジトリをフォークしてみましょう。
 
 ![pr-1](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-1.png)
 
+1. 右上にある **fork** ボタンをクリック
+2. アカウントの選択画面が出た人は、自分の個人アカウントを選択
+
+![pr-2](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-2.png)
+
+自分のリポジトリとして複製されました。
 
 ### リポジトリをクローン(複製)
+
+リポジトリを編集するために、ローカルにクローンしましょう。
+
+Githubクライアントで、"＋(リポジトリの追加)" ボタンを押し、  
+自分のGithub個人アカウントから、フォークした **dive-into-github** を選択します。
+
+![pr-3](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-3.png)
+
