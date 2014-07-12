@@ -168,3 +168,24 @@ Githubクライアントを見ると、"Uncomitted changes" として修正の�
 状態が同期されます。
 
 ![pr-7](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-7.png)
+
+Sync が完了したら、自分のGithubページのリポジトリが更新されています。
+
+![pr-8](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-8.png)
+
+### PRを出す
+
+では、PRを出してみましょう！
+
+フォーク元のリポジトリで、右側のメニューにある **Pull Request** をクリックすると、
+Pull Request 画面が開きます。
+
+![pr-9](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-9.png)
+
+この画面で、**New pull request** を押してください。
+
+
+![pr-10](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-10.png)
+
+今回はフォークしたリポジトリのPRなので、**compare across forks.** を押してください。
+
