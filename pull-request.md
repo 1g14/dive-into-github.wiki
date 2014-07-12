@@ -122,7 +122,49 @@ https://github.com/1g14/dive-into-github
 リポジトリを編集するために、ローカルにクローンしましょう。
 
 Githubクライアントで、"＋(リポジトリの追加)" ボタンを押し、  
-自分のGithub個人アカウントから、フォークした **dive-into-github** を選択します。
+自分のGithub個人アカウントから、フォークした **dive-into-github** を選択し、
+"Clone" ボタンを押します。
 
 ![pr-3](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-3.png)
 
+フォルダーの参照ダイアログが表示されたら、保存する場所を選んでください。
+
+### 編集する
+
+リポジトリのリストから **dive-into-github** を右クリックし、
+"Open in Explorer" を選択すると、リポジトリが保存されている場所が開きます。
+
+![pr-4](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-4.png)
+
+それではファイルを自由に編集してみましょう。
+
+元々あるindex.htmlなどのファイルをいじっても良いですし、
+新しくファイルを追加しても構いません。
+
+**ただし、`.git` フォルダの中身はGitの設定が入っているので、ここは直接触ってはいけません。**  
+**また、もしこのフォルダを消してしまうと、リポジトリとして機能しなくなってしまいます。**
+
+ここでは、元々あるindex.htmlを編集してみます。
+
+![pr-5](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-5.png)
+
+注意点が1つあって、それは文字コードです。  
+文字コードがUTF-8であれば日本語を使ってもあまり問題ありませんが、
+それ以外の場合文字化けなどの問題が発生します。
+Windowsのメモ帳は文字コードがShift-JISなので、メモ帳で編集すると問題がでます。
+UTF-8対応のエディタを使うか、よくわからない人は、今はとりあえず日本語は使わない方が良いでしょう。
+
+### 修正のコミット
+
+Githubクライアントを見ると、"Uncomitted changes" として修正の内容が表示されていると思います。
+早速、"Summary" にコミットログを書いてコミットしましょう。
+
+![pr-6](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-6.png)
+
+### 修正のプッシュ
+
+コミットすると、画面右上の "Sync" に "+1" と表示されたと思います。
+ここで Sync を実行すると、ローカルの変更がリモート、つまりGithub上のリポジトリにプッシュされ、
+状態が同期されます。
+
+![pr-7](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-7.png)
