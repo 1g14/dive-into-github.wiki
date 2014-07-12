@@ -189,3 +189,23 @@ Pull Request 画面が開きます。
 
 今回はフォークしたリポジトリのPRなので、**compare across forks.** を押してください。
 
+![pr-11](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-11.png)
+
+このように、
+
+- base fork : PRを出したいフォーク元のリポジトリ
+- head fork : 自分のアカウントのリポジトリ
+
+を選んでください。
+
+PRを出す内容が表示されますので、**Create pull request** を押します。
+
+![pr-12](https://raw.github.com/wiki/1g14/dive-into-github/images/pr-12.png)
+
+PRに対するコメントを書いて、 **Create pull request** を押します。
+
+これでPRが出せました！
+自分の出したPRを確認したいときは、もう一度右側のメニューの **Pull request** から確認できます。
+
+あとは取り込んでくれるのを待つだけです。  
+今回は、1g14の管理者である私が取り込みを行います。
